@@ -1,0 +1,65 @@
+#Use the try-except condition under the whole if-elif-else condition for better code
+
+print("**********Welcome to the Area  Calci RAI SOUL*************")
+print("1 for Square Area","\n2 for Triangle Area","\n3 for Circle Area")
+
+choice =int(input("Enter the choice :"))
+
+if choice == 1:
+    side=float(input("Enter the Side value: "))
+    area=side**2
+    try:
+        if side>0:
+            print(f"The Area of Square is ={area:.2f}")
+        else:
+            print("Enter the Positive Num")
+    except ValueError:
+        print("Invalid Input")
+
+elif choice == 2:
+    length=float(input("Enter the Length"))
+    breadth=float(input("Enter the Breadth "))
+    area=0.5*length*breadth
+    try:
+        if length>0:
+            print(f"Area of Triangle ={area:.2f}")
+        else:
+            print("Enter the Positive Num")
+    except ValueError:
+        print("Invalid Error")
+
+elif choice == 3:
+    radius=float(input("Enter the radius "))
+    area=3.14*radius**2
+    try:
+        if radius>0:
+            print(f"Area of Circle = {area:.2f}")
+        else:
+            print("Enter the Positive num")
+    except ValueError:
+        print("Invalid Error")
+else:
+    print("Enter Valid Input Dude")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
